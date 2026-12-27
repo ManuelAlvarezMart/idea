@@ -1,0 +1,25 @@
+{
+ "hallazgos": [
+  {
+   "cuando": "27/12, 12:35",
+   "tema": "Oro en las horas de Asia",
+   "resumen": "El oro sube cuando está abierta Asia y no cuando abre Nueva York. Lo ven varias fuentes.",
+   "puntos": [
+    "Comprar al abrir Asia y vender al abrir Londres, el mismo día: así no se paga el coste de la noche.",
+    "Entre 2021 y 2024 ganaba muy justo: unas 3 veces lo que cuesta.",
+    "Casi todo lo ganado viene de 2025 y 2026, cuando el oro se disparó."
+   ],
+   "sigue": "Terminar de leer el estudio más largo y ponerle nota. Aún no se ha probado aquí."
+  },
+  {
+   "cuando": "27/12, 07:35",
+   "tema": "Petróleo antes de los festivos de EE. UU.",
+   "resumen": "El petróleo tiende a subir los cuatro días de bolsa antes de un festivo. Alguien lo ha repetido con datos hasta 2026.",
+   "puntos": [
+    "Son 9 operaciones al año y ganan varias veces lo que cuestan.",
+    "En contra: en 2026 ha perdido, y su nota publicada es 0,42."
+   ],
+   "sigue": "Probarla en el laboratorio, con la regla escrita antes."
+  }
+ ]
+}
