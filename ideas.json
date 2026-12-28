@@ -1,6 +1,36 @@
 {
  "hallazgos": [
   {
+   "cuando": "28/12, 02:10, probado en el laboratorio",
+   "tema": "Petróleo antes de los festivos de EE. UU.",
+   "resumen": "Ganó 10 de los últimos 11 años, pero no se puede distinguir de la suerte. Descartada.",
+   "puntos": [
+    "De 2016 a 2026 gana 0,84 % por operación. Nota 0,56 y pedimos 0,8.",
+    "De 1987 a 2001 no ganaba más que unos días cualquiera."
+   ],
+   "sigue": "Ideas que operen más de 50 veces al año, para salir antes de dudas."
+  },
+  {
+   "cuando": "28/12, 02:05, probado en el laboratorio",
+   "tema": "Semana de vencimiento de opciones",
+   "resumen": "Comprar bolsa de EE. UU. esa semana funcionaba hasta 2008. Ahora pierde.",
+   "puntos": [
+    "De 2016 a 2026 gana 0,07 % por operación y cuesta 0,13 %.",
+    "Las demás semanas van mejor: 0,34 %."
+   ],
+   "sigue": "Descartada."
+  },
+  {
+   "cuando": "27/12, 22:35",
+   "tema": "Dólar contra yen los días de pago en Japón",
+   "resumen": "Comprar antes del cambio oficial de Tokio ya no funciona. Vender justo después puede que sí.",
+   "puntos": [
+    "Vender a las 9:55 de Tokio y cerrar 25 minutos después: unas 70 veces al año.",
+    "Gana unas 3 veces lo que cuesta, muy justo, y solo lo dice una web que vende robots."
+   ],
+   "sigue": "Buscar a alguien más que lo haya medido, sobre todo en 2025 y 2026."
+  },
+  {
    "cuando": "27/12, 19:35",
    "tema": "Oro en Asia: descartado",
    "resumen": "El oro sube de verdad en las horas de Asia, pero muy poco para lo que cuesta operarlo.",
@@ -9,16 +39,6 @@
     "El efecto se ha ido apagando: en 2017 y 2018 perdió, según el estudio más largo."
    ],
    "sigue": "Dólar contra yen los días 5, 10, 15, 20, 25 y 30 de cada mes, cuando las empresas japonesas tienen que comprar dólares para pagar. Son unas 70 veces al año."
-  },
-  {
-   "cuando": "27/12, 07:35",
-   "tema": "Petróleo antes de los festivos de EE. UU.",
-   "resumen": "El petróleo tiende a subir los cuatro días de bolsa antes de un festivo. Alguien lo ha repetido con datos hasta 2026.",
-   "puntos": [
-    "Son 9 operaciones al año y ganan varias veces lo que cuestan.",
-    "En contra: en 2026 ha perdido, y su nota publicada es 0,42."
-   ],
-   "sigue": "Probarla en el laboratorio, con la regla escrita antes."
   }
  ]
 }
