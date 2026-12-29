@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "29/12, 16:35",
+   "tema": "Bolsa de EE. UU.: comprar el lunes si cae",
+   "resumen": "Comprar al cierre de un lunes malo y vender el martes ganaba algo, pero desde 2020 casi nada. Descartada.",
+   "puntos": [
+    "Lo bueno: otro autor la midió en el Nasdaq y gana un 0,16 % por operación con costes, de 2019 a 2026.",
+    "Lo malo: casi todo salió de un solo mes, marzo de 2020. Desde entonces suma un 0,4 % en total, en seis años.",
+    "Gana unas 2,5 veces lo que cuesta, y pedimos 3. Además, opera solo unas 20 veces al año."
+   ],
+   "sigue": "Buscar reglas con números completos para el dólar contra el yen o la bolsa alemana."
+  },
+  {
    "cuando": "29/12, 14:33",
    "tema": "Yen: seguir los movimientos fuertes de una hora",
    "resumen": "Cuando el dólar contra el yen se mueve mucho en una hora, tiende a seguir. Pero solo pasa en ese par, y puede ser suerte.",
@@ -50,16 +61,6 @@
     "Gana entre 1,2 y 2,7 veces lo que cuesta, y cada año menos."
    ],
    "sigue": "Descartada."
-  },
-  {
-   "cuando": "27/12, 19:35",
-   "tema": "Oro en Asia: descartado",
-   "resumen": "El oro sube de verdad en las horas de Asia, pero muy poco para lo que cuesta operarlo.",
-   "puntos": [
-    "De 2012 a 2018 ganaba solo 1,7 veces lo que cuesta, y pedimos 3.",
-    "El efecto se ha ido apagando: en 2017 y 2018 perdió, según el estudio más largo."
-   ],
-   "sigue": "Dólar contra yen los días 5, 10, 15, 20, 25 y 30 de cada mes, cuando las empresas japonesas tienen que comprar dólares para pagar. Son unas 70 veces al año."
   }
  ],
  "recetas": [
