@@ -66,6 +66,231 @@
  ],
  "recetas": [
   {
+   "tema": "Caída bajo Bollinger y vuelta a la media, divisas e índices en 1 hora",
+   "datos": [
+    "USDJPY_H1",
+    "EURUSD_H1",
+    "US500_H1",
+    "USTEC_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 20,
+      "k": 2
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Bollinger y RSI agotados a la vez, divisas y DAX en 1 hora",
+   "datos": [
+    "GBPUSD_H1",
+    "EURGBP_H1",
+    "AUDUSD_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 20,
+      "k": 2
+     },
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 30
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Medias de 9 y 21 con objetivo doble del stop, divisas e índices",
+   "datos": [
+    "USDJPY_H1",
+    "GBPUSD_H1",
+    "DE40_H1",
+    "USTEC_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 21
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Cuatro cierres seguidos a favor, salir en 5 velas, divisas e índices",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDJPY_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "racha",
+      "n": 4,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 5
+   }
+  },
+  {
+   "tema": "Retroceso con RSI(14) a favor de la media de 50, 15 minutos",
+   "datos": [
+    "USTEC_M15",
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 40
+     },
+     {
+      "tipo": "tendencia",
+      "n": 50,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 20 velas, salir al perder las otras 20, yen y euro",
+   "datos": [
+    "USDJPY_H1",
+    "EURUSD_H1",
+    "XAUUSD_H1",
+    "USTEC_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "canal",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Tortugas rápidas en 1 hora sin filtro, yen e índices de EE. UU.",
+   "datos": [
+    "USDJPY_H1",
+    "US500_H1",
+    "USTEC_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "canal",
+     "n": 10
+    }
+   }
+  },
+  {
+   "tema": "Comprar retroceso corto en tendencia, 5 velas máximo, divisas y oro",
+   "datos": [
+    "USDJPY_H1",
+    "EURUSD_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 2,
+      "u": 10
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 5,
+    "salida": {
+     "tipo": "media",
+     "n": 5
+    }
+   }
+  },
+  {
    "tema": "Retroceso corto a favor de la tendencia, índices",
    "datos": [
     "US500_H1",
