@@ -66,6 +66,128 @@
  ],
  "recetas": [
   {
+   "tema": "Comprar rotura de 30 velas, 60 velas como mucho, divisas e índices",
+   "datos": [
+    "EURUSD_H1",
+    "USDJPY_H1",
+    "US500_H1",
+    "USTEC_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 30,
+      "signo": 1
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2.5,
+    "rr": 2,
+    "max_velas": 60,
+    "salida": {
+     "tipo": "canal",
+     "n": 30
+    }
+   }
+  },
+  {
+   "tema": "Comprar con la media de 20 sobre la de 50, 60 velas como mucho",
+   "datos": [
+    "USDJPY_H1",
+    "GBPUSD_H1",
+    "US500_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 20,
+      "l": 50
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2.5,
+    "rr": 2,
+    "max_velas": 60
+   }
+  },
+  {
+   "tema": "Comprar RSI(14) agotado, objetivo triple, Nasdaq y divisas, 15 minutos",
+   "datos": [
+    "USTEC_M15",
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 30
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 3,
+    "max_velas": 100
+   }
+  },
+  {
+   "tema": "Ir contra la rotura del máximo o mínimo de ayer, euro",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "dia_anterior",
+      "signo": -1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 5.7,
+    "rr": 0.46,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Romper en Londres el rango de la noche, yen, euro y libra, 15 minutos",
+   "datos": [
+    "USDJPY_M15",
+    "EURUSD_M15",
+    "GBPUSD_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 28,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     9,
+     3
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 2,
+    "max_velas": 36
+   }
+  },
+  {
    "tema": "Caída bajo Bollinger y vuelta a la media, divisas e índices en 1 hora",
    "datos": [
     "USDJPY_H1",
