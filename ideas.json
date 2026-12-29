@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "29/12, 14:33",
+   "tema": "Yen: seguir los movimientos fuertes de una hora",
+   "resumen": "Cuando el dólar contra el yen se mueve mucho en una hora, tiende a seguir. Pero solo pasa en ese par, y puede ser suerte.",
+   "puntos": [
+    "Lo bueno: en la prueba de otro autor, con costes, gana de 2014 a 2020 y también de 2021 a 2026.",
+    "Lo malo: falla en el euro, en la libra y en otros cinco pares con el yen.",
+    "Ganó un 54 % en casi 10 años, con una caída del 27 % por el camino. El autor no cuenta los números exactos de su regla."
+   ],
+   "sigue": "Buscar si alguien publica la regla completa. Sin ella, el laboratorio no la puede probar."
+  },
+  {
    "cuando": "29/12, 09:35",
    "tema": "El euro según la hora del día",
    "resumen": "El euro baja en horas de oficina de Europa y sube en las de EE. UU. Es real, pero se está apagando.",
