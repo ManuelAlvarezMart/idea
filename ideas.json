@@ -1,6 +1,16 @@
 {
  "hallazgos": [
   {
+   "cuando": "29/12, 09:35",
+   "tema": "El euro según la hora del día",
+   "resumen": "El euro baja en horas de oficina de Europa y sube en las de EE. UU. Es real, pero se está apagando.",
+   "puntos": [
+    "Pasa porque las empresas de cada zona compran la moneda de la otra en su horario.",
+    "Entre 2014 y 2019 ya ganaba menos de 2 veces lo que cuesta, y pedimos 3."
+   ],
+   "sigue": "El laboratorio la prueba solo, con dos recetas."
+  },
+  {
    "cuando": "28/12, 02:10, probado en el laboratorio",
    "tema": "Petróleo antes de los festivos de EE. UU.",
    "resumen": "Ganó 10 de los últimos 11 años, pero no se puede distinguir de la suerte. Descartada.",
@@ -21,14 +31,14 @@
    "sigue": "Descartada."
   },
   {
-   "cuando": "27/12, 22:35",
+   "cuando": "28/12, 02:35",
    "tema": "Dólar contra yen los días de pago en Japón",
-   "resumen": "Comprar antes del cambio oficial de Tokio ya no funciona. Vender justo después puede que sí.",
+   "resumen": "Vender justo después del cambio oficial de Tokio gana poco para lo que cuesta. Descartada.",
    "puntos": [
-    "Vender a las 9:55 de Tokio y cerrar 25 minutos después: unas 70 veces al año.",
-    "Gana unas 3 veces lo que cuesta, muy justo, y solo lo dice una web que vende robots."
+    "Otros también lo han medido y lo ven.",
+    "Gana entre 1,2 y 2,7 veces lo que cuesta, y cada año menos."
    ],
-   "sigue": "Buscar a alguien más que lo haya medido, sobre todo en 2025 y 2026."
+   "sigue": "Descartada."
   },
   {
    "cuando": "27/12, 19:35",
@@ -39,6 +49,145 @@
     "El efecto se ha ido apagando: en 2017 y 2018 perdió, según el estudio más largo."
    ],
    "sigue": "Dólar contra yen los días 5, 10, 15, 20, 25 y 30 de cada mes, cuando las empresas japonesas tienen que comprar dólares para pagar. Son unas 70 veces al año."
+  }
+ ],
+ "recetas": [
+  {
+   "tema": "Vuelta a la media, AUDCAD",
+   "datos": [
+    "AUDCAD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 20,
+      "k": 2
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 80
+   }
+  },
+  {
+   "tema": "Rotura de 20 velas, oro",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 55 velas, oro",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 55,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Euro en horas de oficina de Europa, vender",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "volatilidad",
+      "x": 0.4,
+      "modo": "alta"
+     }
+    ],
+    "dir": "corto",
+    "sesion": [
+     10,
+     8
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Euro en horas de oficina de EE. UU., comprar",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "volatilidad",
+      "x": 0.4,
+      "modo": "alta"
+     }
+    ],
+    "dir": "largo",
+    "sesion": [
+     18,
+     5
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura a favor de la tendencia, bitcoin",
+   "datos": [
+    "BTCUSD_H4"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
   }
  ]
 }
