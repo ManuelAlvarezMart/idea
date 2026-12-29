@@ -82,7 +82,11 @@
     "cierre_sesion": false,
     "stop_atr": 3,
     "rr": null,
-    "max_velas": 80
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 90
+    }
    }
   },
   {
@@ -103,7 +107,11 @@
     "cierre_sesion": false,
     "stop_atr": 3,
     "rr": null,
-    "max_velas": 0
+    "max_velas": 0,
+    "salida": {
+     "tipo": "canal",
+     "n": 10
+    }
    }
   },
   {
@@ -124,7 +132,11 @@
     "cierre_sesion": false,
     "stop_atr": 3,
     "rr": null,
-    "max_velas": 0
+    "max_velas": 0,
+    "salida": {
+     "tipo": "canal",
+     "n": 20
+    }
    }
   },
   {
@@ -167,7 +179,7 @@
     "dir": "largo",
     "sesion": [
      18,
-     5
+     4
     ],
     "cierre_sesion": true,
     "stop_atr": 3,
@@ -198,7 +210,11 @@
     "cierre_sesion": false,
     "stop_atr": 3,
     "rr": null,
-    "max_velas": 0
+    "max_velas": 0,
+    "salida": {
+     "tipo": "canal",
+     "n": 10
+    }
    }
   }
  ]
