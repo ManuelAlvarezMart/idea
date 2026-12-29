@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "29/12, 18:53",
+   "tema": "Bitcoin: sube de noche, baja de día",
+   "resumen": "Desde que hay fondos de bitcoin en la bolsa de EE. UU., casi todo lo ganado llega con esa bolsa cerrada. En sus horas, baja.",
+   "puntos": [
+    "Lo bueno: de enero de 2024 a abril de 2026, tenerlo solo de noche ganó un 160 %, y solo de día perdió un 41 %, sin contar costes.",
+    "Lo malo: son poco más de dos años. Antes de 2024 también subía de día, y lo que se ganaría vendiendo de día puede ser suerte.",
+    "Vender de día ganaría cerca de un 0,05 % por operación, unas 3,7 veces lo que cuesta entrar y salir."
+   ],
+   "sigue": "El laboratorio la probará solo, con una receta que vende en esas horas. La parte de noche no cabe: habría que comprar a una hora no permitida."
+  },
+  {
    "cuando": "29/12, 17:35",
    "tema": "Yen: seguir los movimientos fuertes",
    "resumen": "Dos autores ven que el dólar contra el yen tiende a seguir cuando se mueve con fuerza. Ninguno cuenta su regla completa, así que no se puede probar.",
@@ -51,19 +62,106 @@
     "Las demás semanas van mejor: 0,34 %."
    ],
    "sigue": "Descartada."
-  },
-  {
-   "cuando": "28/12, 02:35",
-   "tema": "Dólar contra yen los días de pago en Japón",
-   "resumen": "Vender justo después del cambio oficial de Tokio gana poco para lo que cuesta. Descartada.",
-   "puntos": [
-    "Otros también lo han medido y lo ven.",
-    "Gana entre 1,2 y 2,7 veces lo que cuesta, y cada año menos."
-   ],
-   "sigue": "Descartada."
   }
  ],
  "recetas": [
+  {
+   "tema": "Rotura de 24 horas a favor de la tendencia, un día, oro",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 24,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 24
+   }
+  },
+  {
+   "tema": "Romper el máximo o mínimo de ayer y cerrar en el día, oro",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "dia_anterior",
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     2,
+     20
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Seguir una vela muy fuerte de 1 hora, euro",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "impulso",
+      "x": 2,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     9,
+     13
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": 3,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Bitcoin en horas de bolsa de EE. UU., vender",
+   "datos": [
+    "BTCUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "volatilidad",
+      "x": 0.4,
+      "modo": "alta"
+     }
+    ],
+    "dir": "corto",
+    "sesion": [
+     16,
+     6
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
   {
    "tema": "Vuelta a la media, AUDCAD",
    "datos": [
