@@ -67,6 +67,313 @@
  ],
  "recetas": [
   {
+   "tema": "Tres cierres seguidos en contra y salir al primero a favor, EE. UU.",
+   "datos": [
+    "USTEC_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "racha",
+      "n": 3,
+      "signo": -1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     16,
+     6
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 2
+    }
+   }
+  },
+  {
+   "tema": "Romper el máximo o mínimo de ayer en horas de bolsa, EE. UU.",
+   "datos": [
+    "USTEC_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "dia_anterior",
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     16,
+     6
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Mínimo de 10 velas a favor de la media de 200, 15 minutos, Nasdaq",
+   "datos": [
+    "USTEC_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 10,
+      "signo": -1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     16,
+     6
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 5
+    }
+   }
+  },
+  {
+   "tema": "Medias de 10 y 30 sobre la de 200 en horas de bolsa, Nasdaq",
+   "datos": [
+    "USTEC_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 10,
+      "l": 30
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     16,
+     6
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 18 velas con objetivo de 1,5 y dos días como mucho, euro",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 18,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.9,
+    "rr": 1.47,
+    "max_velas": 48
+   }
+  },
+  {
+   "tema": "Bollinger de 50 y RSI(9) agotados, dólar canadiense",
+   "datos": [
+    "USDCAD_H1",
+    "CADCHF_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 50,
+      "k": 2
+     },
+     {
+      "tipo": "rsi",
+      "n": 9,
+      "u": 25
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 50
+    }
+   }
+  },
+  {
+   "tema": "Agotamiento RSI(6) 20/80, salir en 8 velas, divisas y EE. UU.",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDJPY_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 6,
+      "u": 20
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 8
+   }
+  },
+  {
+   "tema": "RSI lento de 28 velas a 40/60, salir en 8 velas, divisas y DAX",
+   "datos": [
+    "AUDUSD_H1",
+    "USDCAD_H1",
+    "EURJPY_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 28,
+      "u": 40
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 8
+   }
+  },
+  {
+   "tema": "Bollinger de 96 velas a 2, salir en 8 velas, cruces y Nasdaq",
+   "datos": [
+    "EURGBP_H1",
+    "EURCHF_H1",
+    "AUDNZD_H1",
+    "USTEC_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 96,
+      "k": 2
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 8
+   }
+  },
+  {
+   "tema": "Rotura de 96 velas y salir en 16, yen, libra e índices",
+   "datos": [
+    "USDJPY_H1",
+    "GBPJPY_H1",
+    "US30_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 96,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 16
+   }
+  },
+  {
+   "tema": "Rotura de 12 velas de 15 minutos y salir en 4, divisas y Nasdaq",
+   "datos": [
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15",
+    "USTEC_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 12,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 4
+   }
+  },
+  {
+   "tema": "Romper el máximo o mínimo de ayer, ganancia muy corta, libra",
+   "datos": [
+    "GBPUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "dia_anterior",
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 0.6,
+    "rr": 0.5,
+    "max_velas": 0
+   }
+  },
+  {
    "tema": "Comprar retroceso RSI(2) en tendencia, salir en 45 minutos, oro y divisas",
    "datos": [
     "XAUUSD_M15",
