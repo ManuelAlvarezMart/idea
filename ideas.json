@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "31/12, 00:55",
+   "tema": "El yen sigue en la dirección que lleva",
+   "resumen": "Dos autores han medido que, cuando el dólar se mueve frente al yen durante unas horas, tiende a seguir. Solo pasa en ese par.",
+   "puntos": [
+    "Lo bueno: de 2020 a 2026 una prueba ganó 1,32 por cada 1 que perdió, en 995 operaciones. Sale a unas 5 veces lo que cuesta, según mis cuentas.",
+    "Lo malo: en la otra prueba, de 2017 a 2026, los tres primeros años pierden, y la cuenta llegó a caer un 27 % desde su máximo.",
+    "En el euro, la libra y otros cinco pares con yen no funciona. Puede ser solo la gran caída del yen de estos años."
+   ],
+   "sigue": "El laboratorio probará una receta parecida, con una pieza menos que la original."
+  },
+  {
    "cuando": "30/12, 20:48",
    "tema": "¿El día deshace lo que se movió de noche?",
    "resumen": "Un estudio ganaba yendo por el día en contra de lo que el precio hizo de noche. En los años recientes ya no se ve.",
@@ -34,17 +45,6 @@
    "sigue": "El laboratorio probará nueve recetas con el yen, el franco, la libra y otras monedas."
   },
   {
-   "cuando": "29/12, 18:53",
-   "tema": "Bitcoin: sube de noche, baja de día",
-   "resumen": "Desde que hay fondos de bitcoin en la bolsa de EE. UU., casi todo lo ganado llega con esa bolsa cerrada. En sus horas, baja.",
-   "puntos": [
-    "Lo bueno: de enero de 2024 a abril de 2026, tenerlo solo de noche ganó un 160 %, y solo de día perdió un 41 %, sin contar costes.",
-    "Lo malo: son poco más de dos años. Antes de 2024 también subía de día, y lo que se ganaría vendiendo de día puede ser suerte.",
-    "Vender de día ganaría cerca de un 0,05 % por operación, unas 3,7 veces lo que cuesta entrar y salir."
-   ],
-   "sigue": "El laboratorio la probará solo, con una receta que vende en esas horas. La parte de noche no cabe: habría que comprar a una hora no permitida."
-  },
-  {
    "cuando": "28/12, 02:10, probado en el laboratorio",
    "tema": "Petróleo antes de los festivos de EE. UU.",
    "resumen": "Ganó 10 de los últimos 11 años, pero no se puede distinguir de la suerte. Descartada.",
@@ -66,6 +66,34 @@
   }
  ],
  "recetas": [
+  {
+   "tema": "Yen a favor de su media de 50 en horas de día, salir al cruzarla",
+   "datos": [
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 50,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     7,
+     10
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 7.5,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 50
+    }
+   }
+  },
   {
    "tema": "Libra a un lado de su media de 20 desde las 11 de Londres",
    "datos": [
@@ -2595,30 +2623,6 @@
     "cierre_sesion": false,
     "stop_atr": 2,
     "rr": 1.5,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Precio contra su media de 14, objetivo doble, divisas y EE. UU.",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1",
-    "USDJPY_H1",
-    "US500_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 14,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 2,
     "max_velas": 0
    }
   }
