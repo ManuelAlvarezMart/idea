@@ -66,6 +66,30 @@
  ],
  "recetas": [
   {
+   "tema": "Medias de 9 y 21, cerrar cada día antes de la noche, yen",
+   "datos": [
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 21
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     2,
+     20
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 2,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
    "tema": "Rotura de 30 velas, salir al volver al centro, yen y otras divisas",
    "datos": [
     "USDJPY_H1"
