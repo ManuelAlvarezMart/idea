@@ -6,7 +6,7 @@
    "resumen": "Una moneda tiende a bajar en el horario de oficina de su país y a subir fuera de él. Pasa en varias monedas, pero cada vez se gana menos.",
    "puntos": [
     "Lo bueno: tiene un motivo claro, porque las empresas de cada país compran moneda extranjera en su horario. Lo miden varios estudios desde 1993.",
-    "Lo malo: vender dólares de la noche de Tokio a la mañana de Londres ganaba un 6 % al año hasta 2004, y un 2 % de 2014 a 2019, sin contar costes.",
+    "Lo malo: vender dólares desde la mañana de Tokio hasta que abre Londres ganaba un 6 % al año hasta 2004, y un 2 % de 2014 a 2019, sin contar costes.",
     "Otra medición, solo del euro y con costes, ganaba de 2015 a 2022 y pierde un poco desde 2023."
    ],
    "sigue": "El laboratorio probará nueve recetas con el yen, el franco, la libra y otras monedas."
@@ -45,16 +45,6 @@
    "sigue": "Buscar reglas con números completos para el dólar contra el yen o la bolsa alemana."
   },
   {
-   "cuando": "29/12, 09:35",
-   "tema": "El euro según la hora del día",
-   "resumen": "El euro baja en horas de oficina de Europa y sube en las de EE. UU. Es real, pero se está apagando.",
-   "puntos": [
-    "Pasa porque las empresas de cada zona compran la moneda de la otra en su horario.",
-    "Entre 2014 y 2019 ya ganaba menos de 2 veces lo que cuesta, y pedimos 3."
-   ],
-   "sigue": "El laboratorio la prueba solo, con dos recetas."
-  },
-  {
    "cuando": "28/12, 02:10, probado en el laboratorio",
    "tema": "Petróleo antes de los festivos de EE. UU.",
    "resumen": "Ganó 10 de los últimos 11 años, pero no se puede distinguir de la suerte. Descartada.",
@@ -63,6 +53,16 @@
     "De 1987 a 2001 no ganaba más que unos días cualquiera."
    ],
    "sigue": "Ideas que operen más de 50 veces al año, para salir antes de dudas."
+  },
+  {
+   "cuando": "28/12, 02:05, probado en el laboratorio",
+   "tema": "Semana de vencimiento de opciones",
+   "resumen": "Comprar bolsa de EE. UU. esa semana funcionaba hasta 2008. Ahora pierde.",
+   "puntos": [
+    "De 2016 a 2026 gana 0,07 % por operación y cuesta 0,13 %.",
+    "Las demás semanas van mejor: 0,34 %."
+   ],
+   "sigue": "Descartada."
   }
  ],
  "recetas": [
