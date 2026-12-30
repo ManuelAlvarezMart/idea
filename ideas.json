@@ -66,6 +66,160 @@
  ],
  "recetas": [
   {
+   "tema": "Ir contra el precio alejado de su media de 10 horas, cruces y euro",
+   "datos": [
+    "EURGBP_H1",
+    "EURCHF_H1",
+    "EURUSD_H1",
+    "AUDUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 10,
+      "signo": -1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 10
+    }
+   }
+  },
+  {
+   "tema": "Precio a favor de su media de 100, un día como mucho, divisas y Nasdaq",
+   "datos": [
+    "EURUSD_H1",
+    "USDJPY_H1",
+    "USTEC_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 100,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 1,
+    "max_velas": 24
+   }
+  },
+  {
+   "tema": "Rotura de 20 velas con objetivo igual al stop, un día como mucho",
+   "datos": [
+    "EURUSD_H1",
+    "USDJPY_H1",
+    "USTEC_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 1,
+    "max_velas": 24
+   }
+  },
+  {
+   "tema": "Bollinger de 20 con objetivo igual al stop, un día como mucho",
+   "datos": [
+    "EURUSD_H1",
+    "USDJPY_H1",
+    "USTEC_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 20,
+      "k": 2
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 1,
+    "max_velas": 24
+   }
+  },
+  {
+   "tema": "Medias de 20 y 50 con objetivo igual al stop, un día como mucho",
+   "datos": [
+    "EURUSD_H1",
+    "USDJPY_H1",
+    "USTEC_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 20,
+      "l": 50
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 1,
+    "max_velas": 24
+   }
+  },
+  {
+   "tema": "Rotura de 20 velas a favor de la media de 200, bitcoin en 1 hora",
+   "datos": [
+    "BTCUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "canal",
+     "n": 20
+    }
+   }
+  },
+  {
    "tema": "Rotura de 20 velas, salir al volver al centro, yen, oro, euro, EE. UU.",
    "datos": [
     "USDJPY_H1",
