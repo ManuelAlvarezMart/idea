@@ -66,6 +66,97 @@
  ],
  "recetas": [
   {
+   "tema": "Rotura de 20 velas, salir al volver al centro, yen, oro, euro, EE. UU.",
+   "datos": [
+    "USDJPY_H1",
+    "EURUSD_H1",
+    "US500_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Medias de 9 y 20 en horas de bolsa, cerrar en el día, EE. UU.",
+   "datos": [
+    "US500_H1",
+    "US30_H1",
+    "USTEC_H1",
+    "USTEC_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 20
+     },
+     {
+      "tipo": "tendencia",
+      "n": 10,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     16,
+     6
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 9
+    }
+   }
+  },
+  {
+   "tema": "Medias de 8 y 21 en la mañana de Londres, objetivo corto, divisas",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDCHF_H1",
+    "EURUSD_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 8,
+      "l": 21
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     10,
+     8
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 1,
+    "rr": 1.5,
+    "max_velas": 0
+   }
+  },
+  {
    "tema": "Agotamiento RSI(14) 30/70 con objetivo y stop cortos, divisas",
    "datos": [
     "EURUSD_H1",
