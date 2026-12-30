@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "30/12, 14:53",
+   "tema": "Divisas: las horas de oficina de cada país",
+   "resumen": "Una moneda tiende a bajar en el horario de oficina de su país y a subir fuera de él. Pasa en varias monedas, pero cada vez se gana menos.",
+   "puntos": [
+    "Lo bueno: tiene un motivo claro, porque las empresas de cada país compran moneda extranjera en su horario. Lo miden varios estudios desde 1993.",
+    "Lo malo: vender dólares de la noche de Tokio a la mañana de Londres ganaba un 6 % al año hasta 2004, y un 2 % de 2014 a 2019, sin contar costes.",
+    "Otra medición, solo del euro y con costes, ganaba de 2015 a 2022 y pierde un poco desde 2023."
+   ],
+   "sigue": "El laboratorio probará nueve recetas con el yen, el franco, la libra y otras monedas."
+  },
+  {
    "cuando": "29/12, 18:53",
    "tema": "Bitcoin: sube de noche, baja de día",
    "resumen": "Desde que hay fondos de bitcoin en la bolsa de EE. UU., casi todo lo ganado llega con esa bolsa cerrada. En sus horas, baja.",
@@ -52,19 +63,185 @@
     "De 1987 a 2001 no ganaba más que unos días cualquiera."
    ],
    "sigue": "Ideas que operen más de 50 veces al año, para salir antes de dudas."
-  },
-  {
-   "cuando": "28/12, 02:05, probado en el laboratorio",
-   "tema": "Semana de vencimiento de opciones",
-   "resumen": "Comprar bolsa de EE. UU. esa semana funcionaba hasta 2008. Ahora pierde.",
-   "puntos": [
-    "De 2016 a 2026 gana 0,07 % por operación y cuesta 0,13 %.",
-    "Las demás semanas van mejor: 0,34 %."
-   ],
-   "sigue": "Descartada."
   }
  ],
  "recetas": [
+  {
+   "tema": "Comprar retroceso RSI(2) en tendencia, salir en 45 minutos, oro y divisas",
+   "datos": [
+    "XAUUSD_M15",
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 2,
+      "u": 10
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 3
+   }
+  },
+  {
+   "tema": "Comprar bajo Bollinger y salir en 45 minutos, Nasdaq y oro",
+   "datos": [
+    "USTEC_M15",
+    "XAUUSD_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 20,
+      "k": 2
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 3
+   }
+  },
+  {
+   "tema": "Comprar rotura de 20 velas y salir en 45 minutos, oro, Nasdaq y euro",
+   "datos": [
+    "XAUUSD_M15",
+    "USTEC_M15",
+    "EURUSD_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 3
+   }
+  },
+  {
+   "tema": "Comprar con RSI(2) y Bollinger agotados, salir en 45 minutos",
+   "datos": [
+    "XAUUSD_M15",
+    "EURUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 2,
+      "u": 10
+     },
+     {
+      "tipo": "bollinger",
+      "n": 20,
+      "k": 2
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 3
+   }
+  },
+  {
+   "tema": "Medias de 5 y 20 en 1 hora, yen",
+   "datos": [
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 5,
+      "l": 20
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "MACD a un lado de cero (medias de 12 y 26), yen",
+   "datos": [
+    "USDJPY_H1",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 12,
+      "l": 26
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Tres medias en orden, 10, 25 y 75, salir al perder la de 25, yen",
+   "datos": [
+    "USDJPY_H1",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 10,
+      "l": 25
+     },
+     {
+      "tipo": "tendencia",
+      "n": 75,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 25
+    }
+   }
+  },
   {
    "tema": "Comprar dólar contra el franco en la mañana de Europa",
    "datos": [
