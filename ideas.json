@@ -67,6 +67,238 @@
  ],
  "recetas": [
   {
+   "tema": "Comprar Nasdaq y Nikkei en horas de Nueva York, menos el viernes",
+   "datos": [
+    "USTEC_H1",
+    "JP225_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "dia_semana",
+      "d": 4,
+      "modo": "menos"
+     }
+    ],
+    "dir": "largo",
+    "sesion": [
+     15,
+     7
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Comprar DAX en horas de Nueva York, menos el jueves",
+   "datos": [
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "dia_semana",
+      "d": 3,
+      "modo": "menos"
+     }
+    ],
+    "dir": "largo",
+    "sesion": [
+     15,
+     7
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Comprar bolsa inglesa en la mañana de Londres, menos el jueves",
+   "datos": [
+    "UK100_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "dia_semana",
+      "d": 3,
+      "modo": "menos"
+     }
+    ],
+    "dir": "largo",
+    "sesion": [
+     10,
+     5
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Vender DAX en la primera hora y media, objetivo muy corto",
+   "datos": [
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "volatilidad",
+      "x": 0.4,
+      "modo": "alta"
+     }
+    ],
+    "dir": "corto",
+    "sesion": [
+     10,
+     2
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 0.8,
+    "rr": 0.33,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Comprar DAX de media mañana a primera hora de la tarde",
+   "datos": [
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "volatilidad",
+      "x": 0.4,
+      "modo": "alta"
+     }
+    ],
+    "dir": "largo",
+    "sesion": [
+     12,
+     4
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 1.2,
+    "rr": 1.33,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Vender DAX por la tarde si va por debajo de la apertura",
+   "datos": [
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "mov_dia",
+      "x": 0.1,
+      "signo": 1
+     }
+    ],
+    "dir": "corto",
+    "sesion": [
+     16,
+     3
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 1,
+    "rr": 0.3,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Ir contra Bollinger en horas de bolsa, 10 velas máximo, EE. UU.",
+   "datos": [
+    "US500_H1",
+    "US30_H1",
+    "USTEC_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 20,
+      "k": 2
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     16,
+     6
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 10,
+    "salida": {
+     "tipo": "media",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Rotura de 80 velas en horas de Europa y EE. UU., objetivo corto, euro",
+   "datos": [
+    "EURUSD_H1",
+    "USDCHF_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 80,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     10,
+     12
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3.3,
+    "rr": 0.75,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "canal",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Comprar euro bajo su media de 25 en la noche de Asia, 15 minutos",
+   "datos": [
+    "EURUSD_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 25,
+      "signo": -1
+     }
+    ],
+    "dir": "largo",
+    "sesion": [
+     2,
+     3
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 25
+    }
+   }
+  },
+  {
    "tema": "Precio a un lado de su media de 200 en horas de bolsa, EE. UU.",
    "datos": [
     "USTEC_H1",
@@ -2384,241 +2616,6 @@
     "cierre_sesion": false,
     "stop_atr": 2.5,
     "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Rotura de 20 velas de 15 minutos, divisas",
-   "datos": [
-    "EURUSD_M15",
-    "GBPUSD_M15"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 20,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 4,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Medias de 9 y 21 a favor de la de 200, euro y bolsa de EE. UU.",
-   "datos": [
-    "EURUSD_H1",
-    "US500_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 9,
-      "l": 21
-     },
-     {
-      "tipo": "tendencia",
-      "n": 200,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 21
-    }
-   }
-  },
-  {
-   "tema": "Rotura de 20 velas a favor de la tendencia, divisas",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1",
-    "USDJPY_H1",
-    "AUDUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 20,
-      "signo": 1
-     },
-     {
-      "tipo": "tendencia",
-      "n": 200,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "canal",
-     "n": 10
-    }
-   }
-  },
-  {
-   "tema": "Cruce de medias de 10 y 40, divisas e índices",
-   "datos": [
-    "EURUSD_H1",
-    "USDJPY_H1",
-    "US500_H1",
-    "DE40_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 10,
-      "l": 40
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Comprar la caída y vender en la media en el día, Nasdaq",
-   "datos": [
-    "USTEC_M15"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "bollinger",
-      "n": 20,
-      "k": 2
-     }
-    ],
-    "dir": "largo",
-    "sesion": [
-     16,
-     6
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 2,
-    "rr": 3,
-    "max_velas": 100,
-    "salida": {
-     "tipo": "media",
-     "n": 20
-    }
-   }
-  },
-  {
-   "tema": "Rotura de 24 horas a favor de la tendencia, un día, oro",
-   "datos": [
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 24,
-      "signo": 1
-     },
-     {
-      "tipo": "tendencia",
-      "n": 200,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 24
-   }
-  },
-  {
-   "tema": "Romper el máximo o mínimo de ayer y cerrar en el día, oro",
-   "datos": [
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "dia_anterior",
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     2,
-     20
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Seguir una vela muy fuerte de 1 hora, euro",
-   "datos": [
-    "EURUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "impulso",
-      "x": 2,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     9,
-     13
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": 3,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Bitcoin en horas de bolsa de EE. UU., vender",
-   "datos": [
-    "BTCUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "volatilidad",
-      "x": 0.4,
-      "modo": "alta"
-     }
-    ],
-    "dir": "corto",
-    "sesion": [
-     16,
-     6
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": null,
     "max_velas": 0
    }
   }
