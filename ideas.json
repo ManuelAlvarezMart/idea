@@ -66,6 +66,124 @@
  ],
  "recetas": [
   {
+   "tema": "Seguir el precio a un lado de su media de 20 y darse la vuelta, euro",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Comprar con la media de 9 sobre la de 21, objetivo doble, EE. UU.",
+   "datos": [
+    "US500_H1",
+    "USTEC_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 21
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Comprar rotura de 20 velas sobre la media de 200, objetivo doble",
+   "datos": [
+    "XAUUSD_H1",
+    "USTEC_H1",
+    "US500_H1",
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Comprar con la media de 9 sobre la de 20, objetivo triple, oro",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 20
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 3,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 24 velas sin filtro, salir a las 24 horas, oro",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 24,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 24
+   }
+  },
+  {
    "tema": "Ir contra el precio alejado de su media de 10 horas, cruces y euro",
    "datos": [
     "EURGBP_H1",
