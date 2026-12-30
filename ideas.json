@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "30/12, 16:53",
+   "tema": "¿La tarde sigue a la mañana? Oro y divisas",
+   "resumen": "Miré si el movimiento de la mañana avisa del de la tarde. En lo que he encontrado, casi no avisa. Descartada.",
+   "puntos": [
+    "En el oro, la tarde de Nueva York fue en la misma dirección que la mañana de Londres el 51,3 % de 1.457 días, de 2021 a 2026. Es casi cara o cruz.",
+    "Un estudio del rublo, de 2005 a 2014, ganaba un 0,001 % al día siguiendo a la mañana, sin contar costes. No da para pagarlos.",
+    "En las crisis ganaba más, un 0,009 % al día, pero sigue siendo muy poco. No encontré mediciones del euro ni del yen."
+   ],
+   "sigue": "Buscar otra idea con motivo. El laboratorio probará doce recetas nuevas de otras reglas."
+  },
+  {
    "cuando": "30/12, 14:53",
    "tema": "Divisas: las horas de oficina de cada país",
    "resumen": "Una moneda tiende a bajar en el horario de oficina de su país y a subir fuera de él. Pasa en varias monedas, pero cada vez se gana menos.",
@@ -32,17 +43,6 @@
     "Una regla más sencilla, que sí está completa, pierde con costes de 2012 a 2026 en ese mismo par."
    ],
    "sigue": "En pausa hasta que alguien publique los números. Ahora toca una idea nueva con motivo."
-  },
-  {
-   "cuando": "29/12, 16:35",
-   "tema": "Bolsa de EE. UU.: comprar el lunes si cae",
-   "resumen": "Comprar al cierre de un lunes malo y vender el martes ganaba algo, pero desde 2020 casi nada. Descartada.",
-   "puntos": [
-    "Lo bueno: otro autor la midió en el Nasdaq y gana un 0,16 % por operación con costes, de 2019 a 2026.",
-    "Lo malo: casi todo salió de un solo mes, marzo de 2020. Desde entonces suma un 0,4 % en total, en seis años.",
-    "Gana unas 2,5 veces lo que cuesta, y pedimos 3. Además, opera solo unas 20 veces al año."
-   ],
-   "sigue": "Buscar reglas con números completos para el dólar contra el yen o la bolsa alemana."
   },
   {
    "cuando": "28/12, 02:10, probado en el laboratorio",
