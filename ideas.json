@@ -66,6 +66,159 @@
  ],
  "recetas": [
   {
+   "tema": "Precio contra su media de 14, objetivo doble, divisas y EE. UU.",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDJPY_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 14,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Retroceso RSI(14) a 40 sobre la media de 200, 48 velas, euro y oro",
+   "datos": [
+    "EURUSD_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 40
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 1.5,
+    "max_velas": 48
+   }
+  },
+  {
+   "tema": "Rotura de 55 velas con objetivo fijo, euro, yen, EE. UU. y oro",
+   "datos": [
+    "EURUSD_H1",
+    "USDJPY_H1",
+    "US500_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 55,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2.5,
+    "rr": 2.4,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 20 velas sobre la media de 200, objetivo triple, índices",
+   "datos": [
+    "US500_H1",
+    "DE40_H1",
+    "USTEC_H1",
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 3,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Medias de 10 y 21 con RSI(14) aún bajo 50, bitcoin y divisas",
+   "datos": [
+    "BTCUSD_H1",
+    "EURUSD_H1",
+    "USDJPY_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 10,
+      "l": 21
+     },
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 50
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1,
+    "rr": 1.5,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Romper el máximo o mínimo de ayer, objetivo doble, oro",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "dia_anterior",
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 2,
+    "max_velas": 100
+   }
+  },
+  {
    "tema": "Comprar rotura de 30 velas, 60 velas como mucho, divisas e índices",
    "datos": [
     "EURUSD_H1",
