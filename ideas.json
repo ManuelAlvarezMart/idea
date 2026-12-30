@@ -66,6 +66,166 @@
  ],
  "recetas": [
   {
+   "tema": "Agotamiento RSI(14) 30/70 con objetivo y stop cortos, divisas",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDJPY_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 30
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 1.67,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Medias de 10 y 50, salir al cruzar el precio la de 50, divisas",
+   "datos": [
+    "USDCHF_H1",
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 10,
+      "l": 50
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 50
+    }
+   }
+  },
+  {
+   "tema": "Medias de 9 y 100 con objetivo doble del stop, libra",
+   "datos": [
+    "GBPUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 100
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Bollinger de 30 velas a 2,5 y vuelta a la media, divisas y bitcoin",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDJPY_H1",
+    "BTCUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 30,
+      "k": 2.5
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 30
+    }
+   }
+  },
+  {
+   "tema": "Retroceso RSI(2) a 5 en tendencia, comprar y vender, euro",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 2,
+      "u": 5
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 5
+    }
+   }
+  },
+  {
+   "tema": "Medias 9 y 21 sobre la de 200, objetivo de 1,5, yen, libra, índices",
+   "datos": [
+    "USDJPY_H1",
+    "GBPUSD_H1",
+    "DE40_H1",
+    "USTEC_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 21
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 1.5,
+    "max_velas": 0
+   }
+  },
+  {
    "tema": "Precio contra su media de 14, objetivo doble, divisas y EE. UU.",
    "datos": [
     "EURUSD_H1",
