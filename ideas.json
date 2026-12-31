@@ -67,6 +67,283 @@
  ],
  "recetas": [
   {
+   "tema": "Romper el rango de 8 horas de la noche con objetivo corto, divisas",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "AUDUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 8,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     9,
+     7
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 0.6,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Romper el rango de Asia de 9 horas con la media de 55 a favor, libra",
+   "datos": [
+    "GBPUSD_H1",
+    "GBPJPY_H1",
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 9,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 55,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     8,
+     14
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 1.9,
+    "rr": 0.5,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 10 velas con objetivo de una vez y media el stop, euro",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 10,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 1.5,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 16 velas con el MACD a favor, objetivo 1,5 veces el stop, euro",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 16,
+      "signo": 1
+     },
+     {
+      "tipo": "cruce",
+      "f": 12,
+      "l": 26
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 1.5,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 20 velas con objetivo más corto que el stop, divisas",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "AUDUSD_H1",
+    "USDCHF_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3.3,
+    "rr": 0.75,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Retroceso a la media de 20 con la de 200 a favor, objetivo doble",
+   "datos": [
+    "EURUSD_H1",
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 20,
+      "l": 200
+     },
+     {
+      "tipo": "tendencia",
+      "n": 20,
+      "signo": -1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Retroceso a la media de 20 con las de 50 y 200, dos días como mucho",
+   "datos": [
+    "GBPUSD_H1",
+    "AUDUSD_H1",
+    "US500_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 50,
+      "l": 200
+     },
+     {
+      "tipo": "tendencia",
+      "n": 20,
+      "signo": -1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 2,
+    "max_velas": 48
+   }
+  },
+  {
+   "tema": "Precio a un lado de su media de 20 en velas de 4 horas, divisas y bolsa",
+   "datos": [
+    "EURUSD_H4",
+    "GBPUSD_H4",
+    "US500_H4",
+    "JP225_H4"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "MACD y media de 169 a favor, salir al cruzar la media, divisas",
+   "datos": [
+    "GBPUSD_H1",
+    "EURUSD_H1",
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 12,
+      "l": 26
+     },
+     {
+      "tipo": "tendencia",
+      "n": 169,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 169
+    }
+   }
+  },
+  {
+   "tema": "Retroceso a la media de 12 con las de 24 y 72 a favor, divisas y bolsa",
+   "datos": [
+    "EURUSD_H1",
+    "USDCAD_H1",
+    "EURJPY_H1",
+    "US30_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 24,
+      "l": 72
+     },
+     {
+      "tipo": "tendencia",
+      "n": 12,
+      "signo": -1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 72
+    }
+   }
+  },
+  {
    "tema": "Retroceso a la media de 15 en tendencia, objetivo igual al stop, divisas",
    "datos": [
     "GBPUSD_H1",
@@ -2397,250 +2674,6 @@
     "stop_atr": 4,
     "rr": 2,
     "max_velas": 0
-   }
-  },
-  {
-   "tema": "Bollinger y RSI(14) a 35 a la vez, salir en 10 velas, yen",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "bollinger",
-      "n": 20,
-      "k": 2
-     },
-     {
-      "tipo": "rsi",
-      "n": 14,
-      "u": 35
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 10
-   }
-  },
-  {
-   "tema": "Tres velas seguidas a favor, objetivo doble, euro, libra, oro y Dow",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_M15",
-    "XAUUSD_H1",
-    "US30_H4"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "racha",
-      "n": 3,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Seguir el precio a un lado de su media de 20 y darse la vuelta, euro",
-   "datos": [
-    "EURUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 20,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 20
-    }
-   }
-  },
-  {
-   "tema": "Comprar con la media de 9 sobre la de 21, objetivo doble, EE. UU.",
-   "datos": [
-    "US500_H1",
-    "USTEC_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 9,
-      "l": 21
-     }
-    ],
-    "dir": "largo",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 1.5,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Comprar rotura de 20 velas sobre la media de 200, objetivo doble",
-   "datos": [
-    "XAUUSD_H1",
-    "USTEC_H1",
-    "US500_H1",
-    "EURUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 20,
-      "signo": 1
-     },
-     {
-      "tipo": "tendencia",
-      "n": 200,
-      "signo": 1
-     }
-    ],
-    "dir": "largo",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Comprar con la media de 9 sobre la de 20, objetivo triple, oro",
-   "datos": [
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 9,
-      "l": 20
-     }
-    ],
-    "dir": "largo",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 1.5,
-    "rr": 3,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Rotura de 24 velas sin filtro, salir a las 24 horas, oro",
-   "datos": [
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 24,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 24
-   }
-  },
-  {
-   "tema": "Ir contra el precio alejado de su media de 10 horas, cruces y euro",
-   "datos": [
-    "EURGBP_H1",
-    "EURCHF_H1",
-    "EURUSD_H1",
-    "AUDUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 10,
-      "signo": -1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "media",
-     "n": 10
-    }
-   }
-  },
-  {
-   "tema": "Precio a favor de su media de 100, un día como mucho, divisas y Nasdaq",
-   "datos": [
-    "EURUSD_H1",
-    "USDJPY_H1",
-    "USTEC_H1",
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 100,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 1.5,
-    "rr": 1,
-    "max_velas": 24
-   }
-  },
-  {
-   "tema": "Rotura de 20 velas con objetivo igual al stop, un día como mucho",
-   "datos": [
-    "EURUSD_H1",
-    "USDJPY_H1",
-    "USTEC_H1",
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 20,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 1.5,
-    "rr": 1,
-    "max_velas": 24
    }
   }
  ]
