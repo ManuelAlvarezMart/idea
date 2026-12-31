@@ -67,6 +67,107 @@
  ],
  "recetas": [
   {
+   "tema": "Medias de 12 y 60 horas con objetivo triple del stop, euro",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 12,
+      "l": 60
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 5,
+    "rr": 3,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Media de 50 de 8 a 18 h, stop ancho, 15 minutos, divisas",
+   "datos": [
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 50,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     8,
+     10
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 7,
+    "rr": 1.6,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "RSI(16) muy agotado a 26/74, 30 velas como mucho, 15 minutos",
+   "datos": [
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 16,
+      "u": 26
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 8,
+    "rr": 1,
+    "max_velas": 30
+   }
+  },
+  {
+   "tema": "Rotura de 20 velas solo si el mercado se mueve más, euro y yen",
+   "datos": [
+    "EURUSD_H1",
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     },
+     {
+      "tipo": "volatilidad",
+      "x": 1,
+      "modo": "alta"
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "canal",
+     "n": 20
+    }
+   }
+  },
+  {
    "tema": "Agotamiento RSI(14) 30/70 y salir a la hora, divisas",
    "datos": [
     "EURUSD_H1",
@@ -2591,95 +2692,6 @@
      "tipo": "contra_media",
      "n": 10
     }
-   }
-  },
-  {
-   "tema": "Rotura de 30 velas de 15 minutos, salir al volver al centro, yen",
-   "datos": [
-    "USDJPY_M15"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 30,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 30
-    }
-   }
-  },
-  {
-   "tema": "Rotura del rango de 40 velas, 40 velas como mucho, yen",
-   "datos": [
-    "USDJPY_H1",
-    "USDJPY_H4"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 40,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 40
-   }
-  },
-  {
-   "tema": "Rotura de 20 velas con objetivo y stop anchos e iguales, yen",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 20,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 4,
-    "rr": 1,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Ir contra el precio muy fuera de Bollinger, 3 desviaciones, yen",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "bollinger",
-      "n": 20,
-      "k": 3
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 4,
-    "rr": 1,
-    "max_velas": 0
    }
   }
  ]
