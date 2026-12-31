@@ -67,6 +67,54 @@
  ],
  "recetas": [
   {
+   "tema": "Agotamiento RSI(14) 30/70 y salir a la hora, divisas",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDJPY_H1",
+    "USDCHF_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 30
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 1
+   }
+  },
+  {
+   "tema": "Seguir la vela de 2 veces lo normal, objetivo doble, euro, EE. UU. y oro",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "US500_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "impulso",
+      "x": 2,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
    "tema": "Romper el rango de 8 horas de la noche con objetivo corto, divisas",
    "datos": [
     "EURUSD_H1",
@@ -2631,48 +2679,6 @@
     "cierre_sesion": false,
     "stop_atr": 4,
     "rr": 1,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Medias de 20 y 75 con objetivo y stop anchos e iguales, yen",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 20,
-      "l": 75
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 4,
-    "rr": 1,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Medias de 10 y 20 en 15 minutos, objetivo doble y stop ancho, yen",
-   "datos": [
-    "USDJPY_M15"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 10,
-      "l": 20
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 4,
-    "rr": 2,
     "max_velas": 0
    }
   }
