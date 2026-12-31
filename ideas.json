@@ -67,6 +67,53 @@
  ],
  "recetas": [
   {
+   "tema": "Rotura del máximo o mínimo de una semana en oro, 1 hora",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 120,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     2,
+     20
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 1.2,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Contra la rotura de 20 velas con objetivo doble, divisas en 4 horas",
+   "datos": [
+    "EURUSD_H4",
+    "GBPUSD_H4",
+    "USDJPY_H4"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": -1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
    "tema": "RSI(2) a 10/90 con la media de 200, compras y ventas, libra, euro y oro",
    "datos": [
     "GBPUSD_H1",
@@ -2654,61 +2701,6 @@
     "stop_atr": 1.9,
     "rr": 1.47,
     "max_velas": 48
-   }
-  },
-  {
-   "tema": "Bollinger de 50 y RSI(9) agotados, dólar canadiense",
-   "datos": [
-    "USDCAD_H1",
-    "CADCHF_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "bollinger",
-      "n": 50,
-      "k": 2
-     },
-     {
-      "tipo": "rsi",
-      "n": 9,
-      "u": 25
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "media",
-     "n": 50
-    }
-   }
-  },
-  {
-   "tema": "Agotamiento RSI(6) 20/80, salir en 8 velas, divisas y EE. UU.",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1",
-    "USDJPY_H1",
-    "US500_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "rsi",
-      "n": 6,
-      "u": 20
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 8
    }
   }
  ]
