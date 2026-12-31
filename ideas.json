@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "--hall",
+   "tema": "Monedas de países parecidos: ¿vuelven a su sitio?",
+   "resumen": "La idea: Australia, Nueva Zelanda y Canadá se parecen, así que el precio entre sus monedas debería volver si se aleja. Las pruebas son flojas.",
+   "puntos": [
+    "Lo bueno: un trabajo de 2010 a 2019 ganó un 6,5 % de media en 38 operaciones con pares de monedas de todo el mundo, sin contar costes.",
+    "Lo malo: son muy pocas operaciones, y contando las que seguían abiertas la media baja al 3,1 %. En otro estudio con otras divisas, en velas de 1 hora de 2001 a 2010, la ganancia desaparece al pagar costes.",
+    "Un estudio del banco central de Nueva Zelanda, con datos de 1986 a 2003, no ve una prueba clara de que su moneda vuelva a su sitio frente a la australiana."
+   ],
+   "sigue": "Cerrada con nota 2 de 5. El laboratorio probará una receta del segundo estudio en otras divisas."
+  },
+  {
    "cuando": "31/12, 00:55",
    "tema": "El yen sigue en la dirección que lleva",
    "resumen": "Dos autores han medido que, cuando el dólar se mueve frente al yen durante unas horas, tiende a seguir. Solo pasa en ese par.",
@@ -21,17 +32,6 @@
     "En acciones de EE. UU., de 2011 a 2024, una tesis ve que gana antes de costes y pierde después de pagarlos."
    ],
    "sigue": "En bolsa, descartada. En divisas no encontré a nadie que la repitiera: el laboratorio probará una receta."
-  },
-  {
-   "cuando": "30/12, 16:53",
-   "tema": "¿La tarde sigue a la mañana? Oro y divisas",
-   "resumen": "Miré si el movimiento de la mañana avisa del de la tarde. En lo que he encontrado, casi no avisa. Descartada.",
-   "puntos": [
-    "En el oro, la tarde de Nueva York fue en la misma dirección que la mañana de Londres el 51,3 % de 1.457 días, de 2021 a 2026. Es casi cara o cruz.",
-    "Un estudio del rublo, de 2005 a 2014, ganaba un 0,001 % al día siguiendo a la mañana, sin contar costes. No da para pagarlos.",
-    "En las crisis ganaba más, un 0,009 % al día, pero sigue siendo muy poco. No encontré mediciones del euro ni del yen."
-   ],
-   "sigue": "Buscar otra idea con motivo. El laboratorio probará doce recetas nuevas de otras reglas."
   },
   {
    "cuando": "30/12, 14:53",
@@ -66,6 +66,211 @@
   }
  ],
  "recetas": [
+  {
+   "tema": "Medias de 20 y 50 a favor de la de 200, objetivo doble, yen",
+   "datos": [
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 20,
+      "l": 50
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Medias de 9 y 21 solo si el mercado se mueve más, objetivo doble, yen",
+   "datos": [
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 21
+     },
+     {
+      "tipo": "volatilidad",
+      "x": 1,
+      "modo": "alta"
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 55 velas a favor de la media de 200, objetivo doble, yen",
+   "datos": [
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 55,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Rotura de 55 velas solo si el mercado se mueve más, yen",
+   "datos": [
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 55,
+      "signo": 1
+     },
+     {
+      "tipo": "volatilidad",
+      "x": 1,
+      "modo": "alta"
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Ir contra el lado de la media de 24 horas y salir en ella, divisas",
+   "datos": [
+    "EURJPY_H1",
+    "GBPUSD_H1",
+    "USDCAD_H1",
+    "USDCHF_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 24,
+      "signo": -1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 24
+    }
+   }
+  },
+  {
+   "tema": "Agotamiento RSI(7) 20/80, objetivo igual al stop, 15 minutos, yen",
+   "datos": [
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 7,
+      "u": 20
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 1,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Retroceso RSI(7) a 20 con la media de 200 a favor, 15 minutos, yen",
+   "datos": [
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 7,
+      "u": 20
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 1,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "RSI(14) a 25/75 solo si el mercado se mueve más, 15 minutos, yen",
+   "datos": [
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 25
+     },
+     {
+      "tipo": "volatilidad",
+      "x": 1,
+      "modo": "alta"
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 1,
+    "max_velas": 0
+   }
+  },
   {
    "tema": "Medias de 12 y 60 horas con objetivo triple del stop, euro",
    "datos": [
@@ -2491,207 +2696,6 @@
     "stop_atr": 3,
     "rr": null,
     "max_velas": 0
-   }
-  },
-  {
-   "tema": "Vender el dólar australiano en su horario de oficina",
-   "datos": [
-    "AUDUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "volatilidad",
-      "x": 0.4,
-      "modo": "alta"
-     }
-    ],
-    "dir": "corto",
-    "sesion": [
-     3,
-     6
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Vender dólar de Tokio a Londres: euro, libra, Australia y N. Zelanda",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1",
-    "AUDUSD_H1",
-    "NZDUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "volatilidad",
-      "x": 0.4,
-      "modo": "alta"
-     }
-    ],
-    "dir": "largo",
-    "sesion": [
-     4,
-     5
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Vender dólar de Tokio a Londres: yen, franco y Canadá",
-   "datos": [
-    "USDJPY_H1",
-    "USDCHF_H1",
-    "USDCAD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "volatilidad",
-      "x": 0.4,
-      "modo": "alta"
-     }
-    ],
-    "dir": "corto",
-    "sesion": [
-     4,
-     5
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Comprar libra y dólar australiano en horas de oficina de EE. UU.",
-   "datos": [
-    "GBPUSD_H1",
-    "AUDUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "volatilidad",
-      "x": 0.4,
-      "modo": "alta"
-     }
-    ],
-    "dir": "largo",
-    "sesion": [
-     15,
-     7
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Vender dólar tras el cambio de Londres: franco y Canadá",
-   "datos": [
-    "USDCHF_H1",
-    "USDCAD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "volatilidad",
-      "x": 0.4,
-      "modo": "alta"
-     }
-    ],
-    "dir": "corto",
-    "sesion": [
-     18,
-     4
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Medias de 9 y 21, cerrar cada día antes de la noche, yen",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 9,
-      "l": 21
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     2,
-     20
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 2,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Rotura de 30 velas, salir al volver al centro, yen y otras divisas",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 30,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 30
-    }
-   }
-  },
-  {
-   "tema": "Rotura de 10 velas de 4 horas, salir al volver al centro, yen",
-   "datos": [
-    "USDJPY_H4"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 10,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 10
-    }
    }
   }
  ]
