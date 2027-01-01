@@ -67,6 +67,184 @@
  ],
  "recetas": [
   {
+   "tema": "Medias de 5 y 21 con RSI(7) a favor, objetivo doble, cruces de divisas",
+   "datos": [
+    "CADCHF_H1",
+    "AUDNZD_H1",
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 5,
+      "l": 21
+     },
+     {
+      "tipo": "tendencia",
+      "n": 13,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Medias de 5, 12 y 28 en orden, salir al cruzar la de 12, 1 hora",
+   "datos": [
+    "EURUSD_H1",
+    "NZDUSD_H1",
+    "EURAUD_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 5,
+      "l": 28
+     },
+     {
+      "tipo": "tendencia",
+      "n": 12,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 12
+    }
+   }
+  },
+  {
+   "tema": "Medias de 8 y 35, abrir solo de antes de Londres a Nueva York",
+   "datos": [
+    "EURUSD_H1",
+    "USDCHF_H1",
+    "USDCAD_H1",
+    "AUDUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 8,
+      "l": 35
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     7,
+     9
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 35
+    }
+   }
+  },
+  {
+   "tema": "Salir del canal de 32 horas a favor de la media de 200",
+   "datos": [
+    "GBPUSD_H1",
+    "USDCAD_H1",
+    "USDJPY_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 3,
+      "l": 200
+     },
+     {
+      "tipo": "tendencia",
+      "n": 32,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 32
+    }
+   }
+  },
+  {
+   "tema": "Media de 100 desde las 12, objetivo triple del stop, divisas",
+   "datos": [
+    "GBPUSD_H1",
+    "EURUSD_H1",
+    "USDJPY_H1",
+    "USDCHF_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 100,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     12,
+     11
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 1.9,
+    "rr": 3,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Media de 13 en velas de 4 horas con objetivo corto, libra",
+   "datos": [
+    "GBPUSD_H4",
+    "GBPJPY_H4"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 13,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.9,
+    "rr": 0.86,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 13
+    }
+   }
+  },
+  {
    "tema": "Romper el máximo o mínimo de ayer y cerrar en el día, yen y dólar",
    "datos": [
     "GBPJPY_H1",
@@ -2618,168 +2796,6 @@
     "salida": {
      "tipo": "contra_media",
      "n": 8
-    }
-   }
-  },
-  {
-   "tema": "Rotura de 60 velas con medias de 20 y 100 a favor, salir a las 20",
-   "datos": [
-    "GBPUSD_H1",
-    "AUDUSD_H1",
-    "EURJPY_H1",
-    "US30_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 60,
-      "signo": 1
-     },
-     {
-      "tipo": "cruce",
-      "f": 20,
-      "l": 100
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "canal",
-     "n": 20
-    }
-   }
-  },
-  {
-   "tema": "Retroceso a la media de 60 con las medias a favor, euro y libra",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 15,
-      "l": 60
-     },
-     {
-      "tipo": "tendencia",
-      "n": 60,
-      "signo": -1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2.6,
-    "rr": 1.67,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Romper el rango de las 10 primeras horas y cerrar en el día, cruces",
-   "datos": [
-    "GBPJPY_H1",
-    "EURJPY_H1",
-    "GBPAUD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 10,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     10,
-     12
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 1.2,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Libra a favor de su media de 96 desde la apertura de Londres, en el día",
-   "datos": [
-    "GBPUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 96,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     10,
-     12
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3.6,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Romper el rango de la noche y cerrar antes de las 22, oro, 15 minutos",
-   "datos": [
-    "XAUUSD_M15"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 32,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     9,
-     13
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 5,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Rotura de 35 velas y salir al romper las 35 en contra, libra e índices",
-   "datos": [
-    "GBPUSD_H1",
-    "USDCAD_H1",
-    "US30_H1",
-    "JP225_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 35,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "canal",
-     "n": 35
     }
    }
   }
