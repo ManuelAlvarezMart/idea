@@ -67,6 +67,148 @@
  ],
  "recetas": [
   {
+   "tema": "Medias de 9 y 14, objetivo de 1,5 veces el stop, divisas e índices, 1 hora",
+   "datos": [
+    "EURUSD_H1",
+    "GBPJPY_H1",
+    "US500_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 6,
+      "l": 20
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.4,
+    "rr": 1.5,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Sidus: medias de 5 y 28 con la de 18, salir si pierde la de 28, 1 hora",
+   "datos": [
+    "GBPUSD_H1",
+    "USDCHF_H1",
+    "EURJPY_H1",
+    "US30_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 5,
+      "l": 28
+     },
+     {
+      "tipo": "tendencia",
+      "n": 18,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 28
+    }
+   }
+  },
+  {
+   "tema": "Impulso de Elder: media de 19 y precio de hace 18 horas, divisas e índices",
+   "datos": [
+    "AUDUSD_H1",
+    "USDCAD_H1",
+    "UK100_H1",
+    "USTEC_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 5,
+      "l": 20
+     },
+     {
+      "tipo": "tendencia",
+      "n": 19,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 24
+    }
+   }
+  },
+  {
+   "tema": "Pares del yen: nube de Ichimoku con medias a favor, objetivo triple, 1 hora",
+   "datos": [
+    "USDJPY_H1",
+    "EURJPY_H1",
+    "GBPJPY_H1",
+    "AUDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 20,
+      "l": 60
+     },
+     {
+      "tipo": "tendencia",
+      "n": 30,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2.5,
+    "rr": 3,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Medias de 7 y 14 con stop corto y objetivo casi doble, 15 minutos",
+   "datos": [
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 5,
+      "l": 20
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 1.8,
+    "max_velas": 0
+   }
+  },
+  {
    "tema": "Medias de 5 y 50 con stop corto y objetivo triple, libra, 1 hora",
    "datos": [
     "GBPUSD_H1"
@@ -2678,134 +2820,6 @@
     "cierre_sesion": false,
     "stop_atr": 1.2,
     "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "RSI(2) a 10/90 con la media de 200, compras y ventas, libra, euro y oro",
-   "datos": [
-    "GBPUSD_H1",
-    "EURUSD_H1",
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "rsi",
-      "n": 2,
-      "u": 10
-     },
-     {
-      "tipo": "tendencia",
-      "n": 200,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "media",
-     "n": 5
-    }
-   }
-  },
-  {
-   "tema": "Comprar sobre la media de 50 con objetivo doble del stop, oro y petróleo",
-   "datos": [
-    "XAUUSD_H1",
-    "XTIUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 50,
-      "signo": 1
-     }
-    ],
-    "dir": "largo",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 1,
-    "rr": 2,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 50
-    }
-   }
-  },
-  {
-   "tema": "Retroceso RSI(10) a 30/70 con la media de 150, objetivo triple, bitcoin",
-   "datos": [
-    "BTCUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "rsi",
-      "n": 10,
-      "u": 30
-     },
-     {
-      "tipo": "tendencia",
-      "n": 150,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 3,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Euro y libra a un lado de su media de 30, objetivo igual al stop",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 30,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3.5,
-    "rr": 1,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Medias de 10 y 30, objetivo igual al stop, euro y libra",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 10,
-      "l": 30
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3.5,
-    "rr": 1,
     "max_velas": 0
    }
   }
