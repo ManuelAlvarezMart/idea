@@ -67,6 +67,148 @@
  ],
  "recetas": [
   {
+   "tema": "Seguir la vela de 9 a 10 de Nueva York, objetivo cuádruple, salir a las 15",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "US500_H1",
+    "US30_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "impulso",
+      "x": 0.3,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     17,
+     1
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 1.3,
+    "rr": 4,
+    "max_velas": 5
+   }
+  },
+  {
+   "tema": "Tres velas a favor de la media de 200, de Londres a Nueva York, en el día",
+   "datos": [
+    "EURUSD_H1",
+    "USDJPY_H1",
+    "USTEC_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "racha",
+      "n": 3,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     8,
+     14
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "RSI(14) a 30 o 70 y aguantar hasta la señal contraria, 1 hora",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "AUDUSD_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 30
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Media corta en la mañana de Nueva York, objetivo doble, libra, euro y oro",
+   "datos": [
+    "GBPUSD_H1",
+    "EURUSD_H1",
+    "US500_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 10,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     14,
+     4
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Romper 4 horas de Asia con la media de 50 a favor, objetivo 1,3, 15 min",
+   "datos": [
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15",
+    "XAUUSD_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 16,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 50,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     5,
+     10
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 4,
+    "rr": 1.3,
+    "max_velas": 0
+   }
+  },
+  {
    "tema": "Medias de 24 y 52 a las 14 h y cerrar a las 20 h, euro, 1 hora",
    "datos": [
     "EURUSD_H1"
@@ -2664,164 +2806,6 @@
     "stop_atr": 3,
     "rr": null,
     "max_velas": 24
-   }
-  },
-  {
-   "tema": "Dos velas a favor sobre la media de 25 y el día a favor, 4 horas",
-   "datos": [
-    "EURUSD_H4",
-    "GBPUSD_H4",
-    "EURJPY_H4",
-    "US500_H4"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "racha",
-      "n": 2,
-      "signo": 1
-     },
-     {
-      "tipo": "tendencia",
-      "n": 25,
-      "signo": 1
-     },
-     {
-      "tipo": "cruce",
-      "f": 3,
-      "l": 90
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2.4,
-    "rr": 1.4,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Retroceso a la media de 6 horas con la de 23 a favor, objetivo triple",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1",
-    "USDJPY_H1",
-    "AUDUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 6,
-      "l": 23
-     },
-     {
-      "tipo": "rsi",
-      "n": 4,
-      "u": 50
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 3,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Precio sobre sus medias de 50 y 100, objetivo doble, salir en la de 50",
-   "datos": [
-    "EURUSD_H1",
-    "AUDUSD_H1",
-    "USDJPY_H1",
-    "EURJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 50,
-      "signo": 1
-     },
-     {
-      "tipo": "cruce",
-      "f": 3,
-      "l": 100
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 2,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 50
-    }
-   }
-  },
-  {
-   "tema": "Tres patos: media de 15 horas a favor de la de 240, objetivo como el stop",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1",
-    "USDCHF_H1",
-    "USDCAD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 15,
-      "signo": 1
-     },
-     {
-      "tipo": "cruce",
-      "f": 3,
-      "l": 240
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2.2,
-    "rr": 1,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 15
-    }
-   }
-  },
-  {
-   "tema": "Precio sobre su media de 100 con impulso a favor, objetivo largo",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1",
-    "NZDUSD_H1",
-    "DE40_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 3,
-      "l": 100
-     },
-     {
-      "tipo": "tendencia",
-      "n": 17,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 1.5,
-    "rr": 4,
-    "max_velas": 0
    }
   }
  ]
