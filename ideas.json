@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "01/01, 22:44",
+   "tema": "¿La bolsa de EE. UU. avisa a las de Japón y Europa?",
+   "resumen": "La idea: lo que hace Nueva York al cerrar lo copian al día siguiente las demás bolsas al abrir. Hay un estudio a favor, pero faltan pruebas de que se pueda aprovechar.",
+   "puntos": [
+    "Lo bueno: un estudio de 2025 dice que la última media hora de Nueva York avisa de la primera media hora de otras bolsas, y que gana incluso pagando costes. Solo pude leer el resumen, que no da cifras.",
+    "Lo malo: otra prueba parecida, de 2015 a 2026, mira si el salto de la noche avisa del final del día en Alemania y Londres. En Alemania dejó de verse desde 2021, y al pagar costes pierde en las dos.",
+    "La duda: si el movimiento ya está hecho cuando abre la bolsa, no queda nada que ganar. Ninguna de las dos fuentes que leí lo aclara."
+   ],
+   "sigue": "Cerrada con nota 2 de 5. No sale ninguna receta: el laboratorio no tiene una pieza que mire una bolsa para operar en otra."
+  },
+  {
    "cuando": "01/01, 12:53",
    "tema": "¿El petróleo avisa de lo que hará el dólar canadiense?",
    "resumen": "La idea: Canadá vende mucho petróleo, así que su moneda debería seguirlo con un poco de retraso. Se mueven a la vez, pero casi no hay retraso que aprovechar.",
@@ -34,17 +45,6 @@
    "sigue": "Cerrada con nota 2 de 5. El laboratorio probará una receta del segundo estudio en otras divisas."
   },
   {
-   "cuando": "31/12, 00:55",
-   "tema": "El yen sigue en la dirección que lleva",
-   "resumen": "Dos autores han medido que, cuando el dólar se mueve frente al yen durante unas horas, tiende a seguir. Solo pasa en ese par.",
-   "puntos": [
-    "Lo bueno: de 2020 a 2026 una prueba ganó 1,32 por cada 1 que perdió, en 995 operaciones. Sale a unas 5 veces lo que cuesta, según mis cuentas.",
-    "Lo malo: en la otra prueba, de 2017 a 2026, los tres primeros años pierden, y la cuenta llegó a caer un 27 % desde su máximo.",
-    "En el euro, la libra y otros cinco pares con yen no funciona. Puede ser solo la gran caída del yen de estos años."
-   ],
-   "sigue": "El laboratorio probará una receta parecida, con una pieza menos que la original."
-  },
-  {
    "cuando": "28/12, 02:10, probado en el laboratorio",
    "tema": "Petróleo antes de los festivos de EE. UU.",
    "resumen": "Ganó 10 de los últimos 11 años, pero no se puede distinguir de la suerte. Descartada.",
@@ -66,6 +66,145 @@
   }
  ],
  "recetas": [
+  {
+   "tema": "Medias de 24 y 52 a las 14 h y cerrar a las 20 h, euro, 1 hora",
+   "datos": [
+    "EURUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 24,
+      "l": 52
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     15,
+     6
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 7,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Medias de 9 y 26, tendencia larga y rotura corta, objetivo 1, DAX",
+   "datos": [
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 26
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     },
+     {
+      "tipo": "ruptura",
+      "n": 5,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 1,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Romper el rango de Asia de 11 a 15 h, stop corto y objetivo doble, yen y franco",
+   "datos": [
+    "USDJPY_H1",
+    "EURJPY_H1",
+    "GBPJPY_H1",
+    "USDCHF_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 9,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     12,
+     4
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 1,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Romper el rango de Nueva York al abrir Asia, stop corto, objetivo doble",
+   "datos": [
+    "AUDUSD_H1",
+    "NZDUSD_H1",
+    "USDJPY_H1",
+    "AUDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 9,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     2,
+     3
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 1,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Oro: medias de 15 y 25, salir al cruzar la de 25, 1 hora",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 15,
+      "l": 25
+     },
+     {
+      "tipo": "tendencia",
+      "n": 25,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 25
+    }
+   }
+  },
   {
    "tema": "RSI(14) a 30 o 70 con medias de 50 y 200, salir en RSI 50, 15 minutos",
    "datos": [
@@ -2682,148 +2821,6 @@
     "cierre_sesion": false,
     "stop_atr": 1.5,
     "rr": 4,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Medias de 21 y 80 con el impulso de 41 horas, salir al perderlo",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1",
-    "USDJPY_H1",
-    "US30_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 21,
-      "l": 80
-     },
-     {
-      "tipo": "tendencia",
-      "n": 41,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 41
-    }
-   }
-  },
-  {
-   "tema": "Medias de 12 y 34 con impulso a favor, objetivo triple del stop",
-   "datos": [
-    "EURUSD_H1",
-    "GBPJPY_H1",
-    "AUDUSD_H1",
-    "USTEC_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 12,
-      "l": 34
-     },
-     {
-      "tipo": "tendencia",
-      "n": 41,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": 3,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 34
-    }
-   }
-  },
-  {
-   "tema": "Media de 10 sobre la de 50, salir si el precio cruza la de 25, 1 hora",
-   "datos": [
-    "EURUSD_H1",
-    "USDCAD_H1",
-    "EURGBP_H1",
-    "JP225_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 10,
-      "l": 50
-     },
-     {
-      "tipo": "tendencia",
-      "n": 25,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 25
-    }
-   }
-  },
-  {
-   "tema": "Comprar bitcoin con la media de 20 sobre la de 50, objetivo doble",
-   "datos": [
-    "BTCUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 20,
-      "l": 50
-     }
-    ],
-    "dir": "largo",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 1.7,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Seguir tres cierres iguales, objetivo algo mayor que el stop, 4 horas",
-   "datos": [
-    "EURUSD_H4",
-    "GBPUSD_H4"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "racha",
-      "n": 3,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 1.3,
-    "rr": 1.25,
     "max_velas": 0
    }
   }
