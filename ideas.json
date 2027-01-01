@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "01/01, 12:53",
+   "tema": "¿El petróleo avisa de lo que hará el dólar canadiense?",
+   "resumen": "La idea: Canadá vende mucho petróleo, así que su moneda debería seguirlo con un poco de retraso. Se mueven a la vez, pero casi no hay retraso que aprovechar.",
+   "puntos": [
+    "Lo bueno: con datos de 2000 a 2009, un estudio vio que el petróleo ayudaba a prever la moneda, sobre todo en los 5 minutos siguientes.",
+    "Lo malo: otro estudio, de 1984 a 2010, vio que el petróleo de ayer apenas ayuda a prever la moneda de hoy. Ninguno de los dos mide si se gana dinero después de costes.",
+    "Desde mediados de la década de 2010 van mucho menos de la mano, según un banco canadiense. En abril de 2026 el petróleo subió con fuerza y la moneda casi no se movió."
+   ],
+   "sigue": "Cerrada con nota 1 de 5. No sale ninguna receta de aquí."
+  },
+  {
    "cuando": "01/01, 10:39",
    "tema": "¿El precio sigue en calma y se gira con nervios?",
    "resumen": "La idea: cuando el mercado está tranquilo, el precio sigue su camino; cuando está nervioso, se da la vuelta. El efecto existe, pero es muy pequeño.",
@@ -34,17 +45,6 @@
    "sigue": "El laboratorio probará una receta parecida, con una pieza menos que la original."
   },
   {
-   "cuando": "30/12, 20:48",
-   "tema": "¿El día deshace lo que se movió de noche?",
-   "resumen": "Un estudio ganaba yendo por el día en contra de lo que el precio hizo de noche. En los años recientes ya no se ve.",
-   "puntos": [
-    "Lo bueno: de 1982 a 2014 ganaba un 0,25 % al día en bolsas y un 0,04 % en divisas, sin contar costes y con la mitad del dinero prestado.",
-    "Lo malo: otro autor lo repitió de 2021 a 2026 con el Nasdaq, el S&P, el Dow y el DAX. Acertó cerca del 49 % de las veces, casi cara o cruz.",
-    "En acciones de EE. UU., de 2011 a 2024, una tesis ve que gana antes de costes y pierde después de pagarlos."
-   ],
-   "sigue": "En bolsa, descartada. En divisas no encontré a nadie que la repitiera: el laboratorio probará una receta."
-  },
-  {
    "cuando": "28/12, 02:10, probado en el laboratorio",
    "tema": "Petróleo antes de los festivos de EE. UU.",
    "resumen": "Ganó 10 de los últimos 11 años, pero no se puede distinguir de la suerte. Descartada.",
@@ -66,6 +66,140 @@
   }
  ],
  "recetas": [
+  {
+   "tema": "Comprar bolsa de EE. UU. con RSI(2) a 10 en velas de 4 horas",
+   "datos": [
+    "US500_H4",
+    "US30_H4",
+    "USTEC_H4"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 2,
+      "u": 10
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 10
+    }
+   }
+  },
+  {
+   "tema": "Yen: RSI(14) cruza 50, stop muy ancho y objetivo doble, 1 hora",
+   "datos": [
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 27,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 5,
+    "rr": 2,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Yen: RSI(9) a un lado de 50 hasta que lo cruce, 1 hora",
+   "datos": [
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 17,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 17
+    }
+   }
+  },
+  {
+   "tema": "Medias de 8 y 26 con la de 55 a favor, objetivo mediano, 15 minutos",
+   "datos": [
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 8,
+      "l": 26
+     },
+     {
+      "tipo": "tendencia",
+      "n": 55,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 1.5,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Medias cortas con RSI(21) a favor, salir si se pierde, divisas, 1 hora",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "AUDUSD_H1",
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 3,
+      "l": 20
+     },
+     {
+      "tipo": "tendencia",
+      "n": 41,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1.9,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 41
+    }
+   }
+  },
   {
    "tema": "Tres cierres en contra, RSI(5) a 30 y media de 200 a favor, 1 hora",
    "datos": [
@@ -2647,139 +2781,6 @@
     "sesion": null,
     "cierre_sesion": false,
     "stop_atr": 3,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Retroceso a la media de 10 en tendencia, stop muy corto, objetivo triple",
-   "datos": [
-    "GBPUSD_H1",
-    "USDCAD_H1",
-    "EURUSD_H1",
-    "US500_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 20,
-      "l": 89
-     },
-     {
-      "tipo": "tendencia",
-      "n": 10,
-      "signo": -1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 0.5,
-    "rr": 3,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Medias de 20 y 50 a favor de la de 200, objetivo doble, yen",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 20,
-      "l": 50
-     },
-     {
-      "tipo": "tendencia",
-      "n": 200,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Medias de 9 y 21 solo si el mercado se mueve más, objetivo doble, yen",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 9,
-      "l": 21
-     },
-     {
-      "tipo": "volatilidad",
-      "x": 1,
-      "modo": "alta"
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Rotura de 55 velas a favor de la media de 200, objetivo doble, yen",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 55,
-      "signo": 1
-     },
-     {
-      "tipo": "tendencia",
-      "n": 200,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Rotura de 55 velas solo si el mercado se mueve más, yen",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 55,
-      "signo": 1
-     },
-     {
-      "tipo": "volatilidad",
-      "x": 1,
-      "modo": "alta"
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2,
     "rr": 2,
     "max_velas": 0
    }
