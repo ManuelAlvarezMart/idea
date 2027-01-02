@@ -1,6 +1,17 @@
 {
  "hallazgos": [
   {
+   "cuando": "02/01, 13:00",
+   "tema": "¿Se gira la bolsa de EE. UU. cuando cierra Europa?",
+   "resumen": "La idea: cuando las bolsas europeas cierran, a las 17:30 de España, se acaban muchas órdenes y el precio podría darse la vuelta. El efecto parece muy pequeño.",
+   "puntos": [
+    "Lo bueno: un estudio de diciembre de 2026 ve que a esa hora se negocia más en Nueva York, sobre todo en las empresas europeas que cotizan allí. Solo pude leer el resumen.",
+    "Lo malo: la vuelta atrás que encuentra es de unas pocas centésimas de un 1 %, la ve solo en esas empresas europeas y no demuestra que se gane dinero después de costes.",
+    "Otro estudio, de 1998 a 2020, mira la bolsa de EE. UU. hora a hora: en la hora de ese cierre la media es casi cero y no se distingue de la suerte."
+   ],
+   "sigue": "Cerrada con nota 1 de 5. No sale ninguna receta de aquí."
+  },
+  {
    "cuando": "01/01, 22:44",
    "tema": "¿La bolsa de EE. UU. avisa a las de Japón y Europa?",
    "resumen": "La idea: lo que hace Nueva York al cerrar lo copian al día siguiente las demás bolsas al abrir. Hay un estudio a favor, pero faltan pruebas de que se pueda aprovechar.",
@@ -34,17 +45,6 @@
    "sigue": "Cerrada con nota 2 de 5. No sale ninguna receta nueva de aquí: el laboratorio ya tiene varias que miran si el mercado está en calma."
   },
   {
-   "cuando": "31/12, 10:44",
-   "tema": "Monedas de países parecidos: ¿vuelven a su sitio?",
-   "resumen": "La idea: Australia, Nueva Zelanda y Canadá se parecen, así que el precio entre sus monedas debería volver si se aleja. Las pruebas son flojas.",
-   "puntos": [
-    "Lo bueno: un trabajo de 2010 a 2019 ganó un 6,5 % de media en 38 operaciones con pares de monedas de todo el mundo, sin contar costes.",
-    "Lo malo: son muy pocas operaciones, y contando las que seguían abiertas la media baja al 3,1 %. En otro estudio con otras divisas, en velas de 1 hora de 2001 a 2010, la ganancia desaparece al pagar costes.",
-    "Un estudio del banco central de Nueva Zelanda, con datos de 1986 a 2003, no ve una prueba clara de que su moneda vuelva a su sitio frente a la australiana."
-   ],
-   "sigue": "Cerrada con nota 2 de 5. El laboratorio probará una receta del segundo estudio en otras divisas."
-  },
-  {
    "cuando": "28/12, 02:10, probado en el laboratorio",
    "tema": "Petróleo antes de los festivos de EE. UU.",
    "resumen": "Ganó 10 de los últimos 11 años, pero no se puede distinguir de la suerte. Descartada.",
@@ -66,6 +66,253 @@
   }
  ],
  "recetas": [
+  {
+   "tema": "RSI(2) a 10 con la media de 200 solo de día en Nueva York, 1 hora",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "AUDUSD_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 2,
+      "u": 10
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     17,
+     6
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 24,
+    "salida": {
+     "tipo": "media",
+     "n": 5
+    }
+   }
+  },
+  {
+   "tema": "RSI(2) a 10 en horas de Nueva York, stop corto y objetivo doble, 1 hora",
+   "datos": [
+    "USDJPY_H1",
+    "GBPUSD_H1",
+    "AUDUSD_H1",
+    "US500_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 2,
+      "u": 10
+     },
+     {
+      "tipo": "tendencia",
+      "n": 200,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     17,
+     6
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 1.5,
+    "rr": 2,
+    "max_velas": 24
+   }
+  },
+  {
+   "tema": "Romper 20 horas con stop de 2, objetivo doble y 48 horas, divisas",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDJPY_H1",
+    "AUDUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 48
+   }
+  },
+  {
+   "tema": "Comprar la rotura de 20 horas, objetivo doble y 48 horas, índices",
+   "datos": [
+    "US500_H1",
+    "US30_H1",
+    "USTEC_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": 2,
+    "max_velas": 48
+   }
+  },
+  {
+   "tema": "Comprar bolsa 2 desviaciones por debajo y salir en la media, 1 hora",
+   "datos": [
+    "US500_H1",
+    "US30_H1",
+    "USTEC_H1",
+    "DE40_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 20,
+      "k": 2
+     }
+    ],
+    "dir": "largo",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "media",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Volver a la media de 20 con stop de 2 y 24 horas como mucho, divisas",
+   "datos": [
+    "GBPUSD_H1",
+    "AUDUSD_H1",
+    "EURUSD_H1",
+    "USDJPY_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "bollinger",
+      "n": 20,
+      "k": 2
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2,
+    "rr": null,
+    "max_velas": 24,
+    "salida": {
+     "tipo": "media",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Medias de 9 y 21 siempre dentro, darse la vuelta al cruzarse, bolsa y oro",
+   "datos": [
+    "USTEC_H1",
+    "US500_H1",
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 21
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Triple aviso: RSI(14) a 35 y precio lejos de su media de 14, 1 hora",
+   "datos": [
+    "EURUSD_H1",
+    "GBPUSD_H1",
+    "USDJPY_H1",
+    "AUDUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "rsi",
+      "n": 14,
+      "u": 35
+     },
+     {
+      "tipo": "bollinger",
+      "n": 14,
+      "k": 1.25
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 0.6,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Media de 5 cruza las de 25 y 50, objetivo de unos 22 puntos, 15 minutos",
+   "datos": [
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 5,
+      "l": 50
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 1.1,
+    "max_velas": 0
+   }
+  },
   {
    "tema": "Romper 20 velas con la media de 200, stop corto y salir en la media de 20",
    "datos": [
@@ -2529,259 +2776,6 @@
     "salida": {
      "tipo": "contra_media",
      "n": 25
-    }
-   }
-  },
-  {
-   "tema": "Oro: medias de 50 y 200 en horas de Nueva York, cerrar en el día, 15 min",
-   "datos": [
-    "XAUUSD_M15"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 50,
-      "l": 200
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     16,
-     6
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 2.3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Comprar Nikkei desde Londres si bajó en la sesión de Tokio",
-   "datos": [
-    "JP225_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "mov_dia",
-      "x": 0.1,
-      "signo": -1
-     }
-    ],
-    "dir": "largo",
-    "sesion": [
-     10,
-     12
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Romper las 20 últimas velas si el mercado se mueve más, EE. UU. y oro",
-   "datos": [
-    "USTEC_H1",
-    "US500_H1",
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 20,
-      "signo": 1
-     },
-     {
-      "tipo": "volatilidad",
-      "x": 1,
-      "modo": "alta"
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 1.8,
-    "rr": 2,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Seguir al precio cuando el mercado se calma, yen, 1 hora",
-   "datos": [
-    "USDJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "tendencia",
-      "n": 12,
-      "signo": 1
-     },
-     {
-      "tipo": "volatilidad",
-      "x": 1,
-      "modo": "baja"
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Ir contra la noche y la mañana si la última vela la sigue, euro a las 14",
-   "datos": [
-    "EURUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "mov_dia",
-      "x": 0.1,
-      "signo": -1
-     },
-     {
-      "tipo": "impulso",
-      "x": 0.3,
-      "signo": -1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     14,
-     4
-    ],
-    "cierre_sesion": false,
-    "stop_atr": 3.2,
-    "rr": 1,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Doble golpe: romper las 5 primeras horas a favor de los días previos, libra",
-   "datos": [
-    "GBPUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 5,
-      "signo": 1
-     },
-     {
-      "tipo": "tendencia",
-      "n": 72,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     5,
-     5
-    ],
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 3.3,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Medias de 10 y 200 en horas de Londres, salir al cruzar la de 10",
-   "datos": [
-    "GBPUSD_H1",
-    "EURUSD_H1",
-    "USDJPY_H1",
-    "GBPJPY_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 10,
-      "l": 200
-     },
-     {
-      "tipo": "tendencia",
-      "n": 10,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     9,
-     9
-    ],
-    "cierre_sesion": false,
-    "stop_atr": 2,
-    "rr": 1.25,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 10
-    }
-   }
-  },
-  {
-   "tema": "Romper el rango de la noche y cerrar a las 16, objetivo largo, euro-libra",
-   "datos": [
-    "EURGBP_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 8,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     8,
-     8
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 2.8,
-    "rr": 1.62,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Romper 5 velas a favor de la media de 90 y salir al cruzarla, 1 hora",
-   "datos": [
-    "DE40_H1",
-    "US500_H1",
-    "XTIUSD_H1",
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "ruptura",
-      "n": 5,
-      "signo": 1
-     },
-     {
-      "tipo": "tendencia",
-      "n": 90,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 90
     }
    }
   }
