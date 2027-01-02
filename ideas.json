@@ -67,6 +67,139 @@
  ],
  "recetas": [
   {
+   "tema": "Precio a un lado de su media de 20, stop ancho y objetivo triple, índices, 1 h",
+   "datos": [
+    "US500_H1",
+    "DE40_H1",
+    "UK100_H1",
+    "JP225_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "tendencia",
+      "n": 20,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 4,
+    "rr": 3,
+    "max_velas": 0,
+    "salida": {
+     "tipo": "contra_media",
+     "n": 20
+    }
+   }
+  },
+  {
+   "tema": "Romper la caja de medianoche con la media de 50, objetivo triple, 15 minutos",
+   "datos": [
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15",
+    "USTEC_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 10,
+      "signo": 1
+     },
+     {
+      "tipo": "tendencia",
+      "n": 50,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     3,
+     9
+    ],
+    "cierre_sesion": false,
+    "stop_atr": 3,
+    "rr": 3,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Seis velas seguidas a favor, objetivo la mitad del stop, divisas, 15 min",
+   "datos": [
+    "EURUSD_M15",
+    "GBPUSD_M15",
+    "USDJPY_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "racha",
+      "n": 6,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 2.5,
+    "rr": 0.5,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Oro: romper las 30 últimas horas, stop corto y objetivo triple",
+   "datos": [
+    "XAUUSD_H1"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "ruptura",
+      "n": 30,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": null,
+    "cierre_sesion": false,
+    "stop_atr": 1,
+    "rr": 3,
+    "max_velas": 0
+   }
+  },
+  {
+   "tema": "Nasdaq: medias de 9 y 21 con la de 20 horas a favor, cerrar el día, 15 min",
+   "datos": [
+    "USTEC_M15"
+   ],
+   "genoma": {
+    "conds": [
+     {
+      "tipo": "cruce",
+      "f": 9,
+      "l": 21
+     },
+     {
+      "tipo": "tendencia",
+      "n": 80,
+      "signo": 1
+     }
+    ],
+    "dir": "ambas",
+    "sesion": [
+     17,
+     5
+    ],
+    "cierre_sesion": true,
+    "stop_atr": 3,
+    "rr": null,
+    "max_velas": 0
+   }
+  },
+  {
    "tema": "Seguir la vela de 9 a 10 de Nueva York, objetivo cuádruple, salir a las 15",
    "datos": [
     "EURUSD_H1",
@@ -2665,147 +2798,6 @@
     "stop_atr": 1.4,
     "rr": 1,
     "max_velas": 1
-   }
-  },
-  {
-   "tema": "Seguir al precio si se aleja un cuarto del rango de un día, en el día",
-   "datos": [
-    "EURUSD_H1",
-    "GBPUSD_H1",
-    "DE40_H1",
-    "US500_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "mov_dia",
-      "x": 1.25,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     2,
-     20
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 2.5,
-    "rr": 1,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Seguir al precio si se aleja medio rango de un día, objetivo muy largo",
-   "datos": [
-    "XAUUSD_H1",
-    "GBPUSD_H1",
-    "USDJPY_H1",
-    "US30_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "mov_dia",
-      "x": 2.5,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 2.5,
-    "rr": 4,
-    "max_velas": 0
-   }
-  },
-  {
-   "tema": "Retroceso a Bollinger de 1,5 a favor de la media de 200, vuelta a la media",
-   "datos": [
-    "US30_H1",
-    "XAUUSD_M15",
-    "EURUSD_H1",
-    "USTEC_M15"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "bollinger",
-      "n": 20,
-      "k": 1.5
-     },
-     {
-      "tipo": "tendencia",
-      "n": 200,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "media",
-     "n": 20
-    }
-   }
-  },
-  {
-   "tema": "Medias de 20 y 180 en orden, salir en la de 180 y cerrar en el día",
-   "datos": [
-    "USDCHF_H1",
-    "AUDUSD_H1",
-    "GBPUSD_H1",
-    "USDJPY_M15"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 20,
-      "l": 180
-     },
-     {
-      "tipo": "tendencia",
-      "n": 20,
-      "signo": 1
-     }
-    ],
-    "dir": "ambas",
-    "sesion": [
-     9,
-     12
-    ],
-    "cierre_sesion": true,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 0,
-    "salida": {
-     "tipo": "contra_media",
-     "n": 180
-    }
-   }
-  },
-  {
-   "tema": "Medias de 5 y 34 y salir a las 24 horas, oro",
-   "datos": [
-    "XAUUSD_H1"
-   ],
-   "genoma": {
-    "conds": [
-     {
-      "tipo": "cruce",
-      "f": 5,
-      "l": 34
-     }
-    ],
-    "dir": "ambas",
-    "sesion": null,
-    "cierre_sesion": false,
-    "stop_atr": 3,
-    "rr": null,
-    "max_velas": 24
    }
   }
  ]
